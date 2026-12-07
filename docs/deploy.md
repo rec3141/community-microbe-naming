@@ -9,7 +9,8 @@ user reaches as the ssh host `dreamhost`:
   index.html          list of workshops (site/landing/index.html, uploaded by hand); also sends
                       old links like /naming/#3/story on to the Igluligaarjuk site
   igluligaarjuk/      symlink to ../igluligaarjuk-microbes (the first site's original folder)
-  grise-fiord/        deploy.sh grise-fiord dreamhost cryomics.org/naming/grise-fiord
+  qei/                deploy.sh qei dreamhost cryomics.org/naming/qei
+  grise-fiord/        old address: index.html forwards to ../qei/
   amundsen/           deploy.sh amundsen dreamhost cryomics.org/naming/amundsen
 ```
 

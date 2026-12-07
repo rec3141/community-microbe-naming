@@ -16,6 +16,6 @@ for P in $PAGES; do
     sed "s/\.\(js\|css\)?v=dev\"/.\1?v=$STAMP\"/g" "$D/$P" > "$TMP/$P"
     rsync -a --chmod=F644 "$TMP/$P" "$HOST:$DIR/$P"
 done
-rsync -a --chmod=D2755,F644 --exclude index.html --exclude cards.html --exclude '*.py' --exclude '.env' --exclude '*.bak*' "$D/" "$HOST:$DIR/"
+rsync -a --chmod=D2755,F644 --exclude index.html --exclude cards.html --exclude '*.py' --exclude '*.pyc' --exclude __pycache__ --exclude '.env' --exclude '*.bak*' "$D/" "$HOST:$DIR/"
 echo "[INFO] deployed $ID to $HOST:$DIR"
 [ -n "$URL" ] && { curl -s "$URL/api/status"; echo; }

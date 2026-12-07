@@ -1,6 +1,6 @@
 {
- "title": "Grise Fiord Bacterial Naming Workshop",
- "inputs_dir": "~/grise-fiord_inputs",
+ "title": "Queen Elizabeth Islands Bacterial Naming Workshop",
+ "inputs_dir": "~/qei_inputs",
  "out_js": "site_data.js",
  "reference_tree": "bac120_r226.tree",
  "min_breadth": 0.3,
@@ -9,7 +9,18 @@
   "marine_accession": "Arctic Marine Co-Assembly MAG"
  },
  "candidates": {
-  "marine": [],
+  "marine": [
+   "lorbin_007",
+   "lorbin_115",
+   "vamb_3151",
+   "metabat_1213",
+   "lorbin_003",
+   "lorbin_083",
+   "metabat_1066",
+   "comebin_1303",
+   "lorbin_136",
+   "dastool-metabat_1141_sub"
+  ],
   "freshwater": []
  },
  "tree_specs": {},
@@ -17,10 +28,30 @@
   "station": "Queen Elizabeth Islands expedition 2025 (NU)",
   "label": "QEI",
   "novel_label": "Queen Elizabeth Islands Novel Species",
-  "metadata_tsv": "~/grise-fiord_inputs/local_metadata_qei.tsv",
-  "site_names": {},
+  "metadata_tsv": "~/qei_inputs/local_metadata_qei.tsv",
+  "site_names": {
+   "Nansen Sound": "Nansen Sound",
+   "Eureka Sound": "Eureka Sound",
+   "Otto Fjord": "Otto Fjord",
+   "Penny Strait": "Penny Strait",
+   "D'Iberville Fjord": "D'Iberville Fjord"
+  },
   "freshwater_sites": [],
-  "exclude_samples": {}
+  "exclude_samples": {
+   "FAZ01860_barcode09": "ship's seawater line (Amundsen site)",
+   "FAZ01860_barcode10": "ship's seawater line (Amundsen site)",
+   "FAZ01860_barcode11": "ship's seawater line (Amundsen site)",
+   "FAZ01860_barcode12": "ship's seawater line (Amundsen site)",
+   "FAZ01860_barcode13": "ship's seawater line (Amundsen site)",
+   "FAZ01860_barcode14": "ship's seawater line (Amundsen site)",
+   "FAZ01860_barcode15": "ship's seawater line (Amundsen site)",
+   "FAZ09920_barcode02": "ship's seawater line (Amundsen site)",
+   "FAZ09920_barcode04": "ship hot or drinking water (Amundsen site)",
+   "FAZ82374_barcode23": "ship hot or drinking water (Amundsen site)",
+   "FAZ82418_barcode16": "ship's seawater line (Amundsen site)",
+   "FAZ82915_barcode23": "ship hot or drinking water (Amundsen site)",
+   "FAZ82955_barcode16": "ship's seawater line (Amundsen site)"
+  }
  },
  "sample_sheet": {
   "xlsx": "~/Downloads/Nanopore_Record_Master(3).xlsx",
@@ -36,7 +67,7 @@
    "lon": -89.6,
    "region": "Queen Elizabeth Islands, Nunavut (75-81°N)",
    "is_ci": true,
-   "desc": "The 2025 expedition samples: sea water from the straits, sounds and fjords of the Queen Elizabeth Islands, north and west of Grise Fiord.",
+   "desc": "The 2025 expedition samples: sea water from the straits, sounds and fjords of the Queen Elizabeth Islands.",
    "habitat": "marine"
   },
   {
@@ -282,5 +313,87 @@
  "fallback_station": {
   "marine": "Other marine samples (site not recorded)",
   "freshwater": "Boreal Shield Freshwater Lakes (MB)"
+ },
+ "mapped_bases": {
+  "marine": "~/qei_inputs/mapped_bases/marine.tsv",
+  "freshwater": "~/qei_inputs/mapped_bases/freshwater.tsv"
+ },
+ "detect_min_bp": 250000,
+ "detect_breadth_ratio": 0.5,
+ "cells_per_litre": {
+  "marine": 1000000000.0,
+  "freshwater": 1000000000.0
+ },
+ "mean_genome_bp": 3000000,
+ "ko_list": "/data/scratch/refdbs/kofam_db/ko_list",
+ "extra_genomes": {
+  "lorbin_007": {
+   "habitat": "marine",
+   "dir": "~/qei_inputs/site/lorbin_007",
+   "tree": "~/qei_inputs/gtdbtk_r226/gtdbtk_trees/gtdbtk.bac120.classify.tree.1.tree",
+   "gtdbtk_summary": "~/qei_inputs/gtdbtk_r226/gtdbtk_taxonomy.tsv"
+  },
+  "lorbin_115": {
+   "habitat": "marine",
+   "dir": "~/qei_inputs/site/lorbin_115",
+   "tree": "~/qei_inputs/gtdbtk_r226/gtdbtk_trees/gtdbtk.bac120.classify.tree.2.tree",
+   "gtdbtk_summary": "~/qei_inputs/gtdbtk_r226/gtdbtk_taxonomy.tsv"
+  },
+  "vamb_3151": {
+   "habitat": "marine",
+   "dir": "~/qei_inputs/site/vamb_3151",
+   "tree": "~/qei_inputs/gtdbtk_r226/gtdbtk_trees/gtdbtk.bac120.classify.tree.3.tree",
+   "gtdbtk_summary": "~/qei_inputs/gtdbtk_r226/gtdbtk_taxonomy.tsv"
+  },
+  "metabat_1213": {
+   "habitat": "marine",
+   "dir": "~/qei_inputs/site/metabat_1213",
+   "tree": "~/qei_inputs/gtdbtk_r226/gtdbtk_trees/gtdbtk.bac120.classify.tree.3.tree",
+   "gtdbtk_summary": "~/qei_inputs/gtdbtk_r226/gtdbtk_taxonomy.tsv"
+  },
+  "lorbin_003": {
+   "habitat": "marine",
+   "dir": "~/qei_inputs/site/lorbin_003",
+   "tree": "~/qei_inputs/gtdbtk_r226/gtdbtk_trees/gtdbtk.bac120.classify.tree.1.tree",
+   "gtdbtk_summary": "~/qei_inputs/gtdbtk_r226/gtdbtk_taxonomy.tsv"
+  },
+  "lorbin_083": {
+   "habitat": "marine",
+   "dir": "~/qei_inputs/site/lorbin_083",
+   "tree": "~/qei_inputs/gtdbtk_r226/gtdbtk_trees/gtdbtk.bac120.classify.tree.5.tree",
+   "gtdbtk_summary": "~/qei_inputs/gtdbtk_r226/gtdbtk_taxonomy.tsv"
+  },
+  "metabat_1066": {
+   "habitat": "marine",
+   "dir": "~/qei_inputs/site/metabat_1066",
+   "tree": "~/qei_inputs/gtdbtk_r226/gtdbtk_trees/gtdbtk.bac120.classify.tree.1.tree",
+   "gtdbtk_summary": "~/qei_inputs/gtdbtk_r226/gtdbtk_taxonomy.tsv"
+  },
+  "comebin_1303": {
+   "habitat": "marine",
+   "dir": "~/qei_inputs/site/comebin_1303",
+   "tree": "~/qei_inputs/gtdbtk_r226/gtdbtk_trees/gtdbtk.bac120.classify.tree.2.tree",
+   "gtdbtk_summary": "~/qei_inputs/gtdbtk_r226/gtdbtk_taxonomy.tsv"
+  },
+  "lorbin_136": {
+   "habitat": "marine",
+   "dir": "~/qei_inputs/site/lorbin_136",
+   "tree": "~/qei_inputs/gtdbtk_r226/gtdbtk_trees/gtdbtk.bac120.classify.tree.1.tree",
+   "gtdbtk_summary": "~/qei_inputs/gtdbtk_r226/gtdbtk_taxonomy.tsv"
+  },
+  "dastool-metabat_1141_sub": {
+   "habitat": "marine",
+   "dir": "~/qei_inputs/site/dastool-metabat_1141_sub",
+   "tree": "~/qei_inputs/gtdbtk_r226/gtdbtk_trees/gtdbtk.bac120.classify.tree.3.tree",
+   "gtdbtk_summary": "~/qei_inputs/gtdbtk_r226/gtdbtk_taxonomy.tsv"
+  }
+ },
+ "extract": {
+  "candidates": {
+   "marine": [],
+   "freshwater": []
+  },
+  "local_flowcells": [],
+  "sketch_tables": {}
  }
 }
