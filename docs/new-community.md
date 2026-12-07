@@ -55,6 +55,7 @@ have no Latin name yet.
 |---|---|---|---|---|
 | `igluligaarjuk` | Chesterfield Inlet, NU | Inuktitut (Aivilingmiutut) | inlet + three lakes, 2025 | done; live |
 | `split-lake` | Split Lake, MB (Tataskweyak Cree Nation) | Swampy Cree (N-dialect) | Aug 2024 survey + Feb 2026 community monitoring | started 2026-11; freshwater only; own station split out ahead of the regional Nelson River rule |
+| `grise-fiord` | Grise Fiord, NU | Inuktitut (North Baffin / North Qikiqtaaluk) | 2025 Queen Elizabeth Islands expedition (sea water, sea ice, glacier ice) | started 2026-12; marine only; candidates from the marine co-assembly; placeholder site live at cryomics.org/naming/grise-fiord |
 | (Anishinaabe) | Lake Winnipeg, MB | Anishinaabemowin | Lake Winnipeg samples | freshwater only; stations "Lake Winnipeg North/South Basin" already exist |
 
 For these communities, ask the user for the folder id, the community's preferred names and

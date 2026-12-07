@@ -1,8 +1,19 @@
 # Deploying a site
 
 The site is static files plus a small PHP proxy (`api/`). It works on any shared host with PHP
-7.4+ and curl, for example DreamHost. Igluligaarjuk is served from
-`cryomics.org/igluligaarjuk-microbes/`, which the user reaches as the ssh host `dreamhost`.
+7.4+ and curl, for example DreamHost. The sites live under `cryomics.org/naming/`, which the
+user reaches as the ssh host `dreamhost`:
+
+```
+~/cryomics.org/naming/
+  index.html          list of workshops (site/landing/index.html, uploaded by hand); also sends
+                      old links like /naming/#3/story on to the Igluligaarjuk site
+  igluligaarjuk/      symlink to ../igluligaarjuk-microbes (the first site's original folder)
+  grise-fiord/        deploy.sh grise-fiord dreamhost cryomics.org/naming/grise-fiord
+```
+
+Add a card to `site/landing/index.html` for each new community and upload it with
+`rsync -a --chmod=F644 site/landing/index.html dreamhost:cryomics.org/naming/index.html`.
 
 ## Steps
 
@@ -17,8 +28,9 @@ The site is static files plus a small PHP proxy (`api/`). It works on any shared
    ANTHROPIC_API_KEY=...
    DAILY_LIMIT=400          # drafts per day, all visitors together (optional)
    ```
-   `lib.php` looks for the file at `dirname(api/, 3)`, which is the home directory when the
-   site sits at `~/<domain>/<folder>/`. Change `home_dir()` if the site sits deeper.
+   `lib.php` uses the nearest folder above `api/` that holds the file, so put it in the home
+   directory whether the site sits at `~/<domain>/<folder>/` or `~/<domain>/naming/<folder>/`.
+   Never put it inside the web root.
    Daily counts go in `~/.<env_slug>-usage/`.
 4. Check: `curl <public-url>/api/status` should print `{"ok":true,"model":...}`.
 

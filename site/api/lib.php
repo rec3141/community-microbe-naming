@@ -5,7 +5,19 @@
 //   DAILY_LIMIT=400        (optional; drafts allowed per day, all users combined)
 const GENDER = ['m' => 'masculine', 'f' => 'feminine', 'n' => 'neuter'];
 
-function home_dir() { return dirname(__DIR__, 3); }  // ~/<domain>/<site>/api -> ~ (adjust if the site sits deeper)
+// The folder holding ~/.<env_slug>.env: the nearest folder above api/ that has the file, so a
+// site can sit at ~/<domain>/<site>/ or deeper (~/<domain>/naming/<site>/). Without the file,
+// ~/<domain>/<site>/api -> ~ as before.
+function home_dir() {
+    static $home = null;
+    if ($home === null) {
+        $home = dirname(__DIR__, 3);
+        for ($d = dirname(__DIR__, 2), $i = 0; $i < 4 && $d !== dirname($d); $d = dirname($d), $i++) {
+            if (is_file($d . '/.' . slug() . '.env')) { $home = $d; break; }
+        }
+    }
+    return $home;
+}
 function slug() { return preg_replace('/[^a-z0-9_-]/', '', prompt_cfg()['env_slug'] ?? 'microbe-naming'); }
 
 function config() {

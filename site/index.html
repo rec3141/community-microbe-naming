@@ -570,7 +570,7 @@ function topEnriched(n=3){
 const ringAngle = (k, n) => -Math.PI/2 + (k/n)*2*Math.PI;
 // Faint polar cladogram behind the ring: root arc around the title, leaves pointing at each microbe.
 function drawCladogram(ring, order){
-  if (!D.homeTree) return;
+  if (!D.homeTree || !C.length) return;
   const slot = Object.fromEntries(order.map((i,k)=>[C[i].id, k])), n = C.length;
   let maxD = 0;
   (function depth(t, d){ t._d = d; if (t.children) t.children.forEach(c=>depth(c, d+1)); else maxD = Math.max(maxD, d); })(D.homeTree, 0);
@@ -1670,6 +1670,8 @@ function exportNames(){
   if (!C.some(c=>c.isolated)) document.getElementById('legLab').style.display = 'none'; }
 initSelector(); buildRing(); buildGuildRow();
 { const w = ['Zero','One','Two','Three','Four','Five','Six','Seven','Eight','Nine','Ten','Eleven','Twelve','Thirteen','Fourteen','Fifteen','Sixteen'][C.length]; document.getElementById('nBugs').textContent = w || C.length;
+  // a site set up before its microbes are chosen
+  if (!C.length) document.getElementById('nBugs').parentElement.textContent = 'The microbes for this workshop are still being chosen. Check back soon.';
   document.getElementById('nMar').textContent = C.filter(c=>c.habitat==='marine').length;
   document.getElementById('nFw').textContent = C.filter(c=>c.habitat!=='marine').length; }
 // show the community knowledge tab only when the community has content for it
