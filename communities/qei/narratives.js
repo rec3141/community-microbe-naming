@@ -162,6 +162,57 @@ window.NARRATIVES = {
   }
 };
 
-// Existing genera (species in a genus that already has a name): Nonlabens, Octadecabacter,
-// Methylotenera, Alpinimonas, Ascidiaceihabitans. TODO: add their LPSN entries.
-window.GENERA = {};
+// Existing genera of the five microbes that are new species in a named genus. From LPSN
+// (https://lpsn.dsmz.de, read 2026-12-07); paper titles from Crossref by DOI.
+window.GENERA = {
+ "Nonlabens": {
+  "full": "Nonlabens Lau et al. 2005",
+  "etym": "Non.la'bens. L. prep. non, not; L. pres. part. labens, gliding; N.L. masc. n. Nonlabens, non-gliding",
+  "gloss": "not gliding",
+  "status": "validly published under the ICNP",
+  "gender": "masculine",
+  "type": "Nonlabens tegetincola",
+  "ref": "Lau SCK, Tsoi MMY, Li X, Plakhotnikova I, Dobretsov S, Wong PK, Pawlik JR, Qian PY (2005) Nonlabens tegetincola gen. nov., sp. nov., a novel member of the family Flavobacteriaceae isolated from a microbial mat in a subtropical estuary. Int J Syst Evol Microbiol 55:2279–2283.",
+  "doi": "10.1099/ijs.0.63810-0"
+ },
+ "Octadecabacter": {
+  "full": "Octadecabacter Gosink et al. 1998",
+  "etym": "Oc.ta.de.ca.bac'ter. Gr. num. oktô, the number eight; Gr. fem. n. dekas, the number ten; N.L. masc. n. bacter, rod; N.L. masc. n. Octadecabacter, an 18-carbon fatty acid-containing rod",
+  "gloss": "rod with an 18-carbon fatty acid",
+  "status": "validly published under the ICNP",
+  "gender": "masculine",
+  "type": "Octadecabacter arcticus",
+  "ref": "Gosink J, Herwig R, Staley J (1997) Octadecabacter arcticus gen. nov., sp. nov., and O. antarcticus, sp. nov., nonpigmented, psychrophilic gas vacuolate bacteria from polar sea ice and water. Syst Appl Microbiol 20:356–365.",
+  "doi": "10.1016/S0723-2020(97)80003-3"
+ },
+ "Methylotenera": {
+  "full": "Methylotenera Kalyuzhnaya et al. 2006",
+  "etym": "Me.thy.lo.te'ne.ra. N.L. neut. n. methylum, the methyl group radical; from French masc. n. méthyle; from French masc. n. méthylène; from Gr. neut. n. methy, wine; from Gr. fem. n. hylê, wood; N.L. neut. n. methyl, pertaining to the methyl radical; L. fem. adj. tenera, delicate; N.L. fem. n. Methylotenera, a methyl group-oxidizing delicate bacterium",
+  "gloss": "delicate methyl-group eater",
+  "status": "validly published under the ICNP",
+  "gender": "feminine",
+  "type": "Methylotenera mobilis",
+  "ref": "Kalyuzhnaya MG, Bowerman S, Lara JC, Lidstrom ME, Chistoserdova L (2006) Methylotenera mobilis gen. nov., sp. nov., an obligately methylamine-utilizing bacterium within the family Methylophilaceae. Int J Syst Evol Microbiol 56:2819–2823.",
+  "doi": "10.1099/ijs.0.64191-0"
+ },
+ "Alpinimonas": {
+  "full": "Alpinimonas Schumann et al. 2012",
+  "etym": "Al.pi.ni'mo.nas. L. masc. adj. alpinus, of or pertaining to the Alps, Alpine; L. fem. n. monas, a unit, monad; N.L. fem. n. Alpinimonas, an Alpine unit (bacterium), a bacterium isolated from the Alps",
+  "gloss": "unit from the Alps",
+  "status": "validly published under the ICNP",
+  "gender": "feminine",
+  "type": "Alpinimonas psychrophila",
+  "ref": "Schumann P, Zhang DC, Redzic M, Margesin R (2012) Alpinimonas psychrophila gen. nov., sp. nov., an actinobacterium of the family Microbacteriaceae isolated from alpine glacier cryoconite. Int J Syst Evol Microbiol 62:2724–2730.",
+  "doi": "10.1099/ijs.0.036160-0"
+ },
+ "Ascidiaceihabitans": {
+  "full": "Ascidiaceihabitans Kim et al. 2014",
+  "etym": "As.ci.di.a.ce.i.ha'bi.tans. N.L. neut. n. Ascidiacea, name of a zoological class; L. pres. part. habitans, a dweller, an inhabitant; N.L. masc. n. Ascidiaceihabitans, Ascidiacea dweller",
+  "gloss": "sea-squirt dweller",
+  "status": "validly published under the ICNP",
+  "gender": "masculine",
+  "type": "Ascidiaceihabitans donghaensis",
+  "ref": "Kim YO, Park S, Nam BH, Lee C, Park JM, Kim DG, Yoon JH (2014) Ascidiaceihabitans donghaensis gen. nov., sp. nov., isolated from the golden sea squirt Halocynthia aurantium. Int J Syst Evol Microbiol 64:3970–3975.",
+  "doi": "10.1099/ijs.0.066399-0"
+ }
+};
