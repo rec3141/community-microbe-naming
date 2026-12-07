@@ -1125,6 +1125,8 @@ for hab, cands, ab, ident, allowed in jobs:
         for sn, cm in ci_sample_meta.items():
             if not cm.get("site") or (cm["site"] in CI_FRESH) != (hab == "freshwater"):
                 continue
+            if sn in LOCAL.get("exclude_samples", {}):
+                continue  # e.g. an extraction control, or a second run of the same library
             sk = sk_by_sample.get(sn, {})
             row = {"id": cm.get("station_id") or sn, "sample": sn, "site": cm["site"], "loc_label": cm["loc_label"],
                    "date": cm.get("date", ""), "ani": round(sk["ani"], 2) if sk else None, "wkid": round(sk["wkid"], 1) if sk else None}
