@@ -10,6 +10,7 @@ user reaches as the ssh host `dreamhost`:
                       old links like /naming/#3/story on to the Igluligaarjuk site
   igluligaarjuk/      symlink to ../igluligaarjuk-microbes (the first site's original folder)
   grise-fiord/        deploy.sh grise-fiord dreamhost cryomics.org/naming/grise-fiord
+  amundsen/           deploy.sh amundsen dreamhost cryomics.org/naming/amundsen
 ```
 
 Add a card to `site/landing/index.html` for each new community and upload it with
