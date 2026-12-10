@@ -24,9 +24,14 @@ genome (`extra_genomes`): `scripts/hpc/bin_site_inputs.sh` cuts its files out of
 `remap_genomes.sh` + `site_abund.sh` give abundance. Pictures: `img/PROMPTS.md`. Nicknames
 are placeholders.
 
-Open: the host community, its place names and spellings, the dictionary and its licence; a
-guild for metabat_1213 (lives inside other cells); stories (`narratives.js`); GTDB r232 trees
-and the all-sample mapping (the deployed build uses GTDB r226 and QEI-only abundance).
+Trees and taxonomy: GTDB r232 (`~/qei_inputs/r232`; skani closest relatives in `skani.tsv`).
+lorbin_115 and lorbin_083 are ANI-classified to existing r232 species codes, so GTDB-Tk gives them
+no tree placement; their trees come from the r226 run. Abundance: all 709 samples mapped to the
+10 genomes (`gf_remap_all/` on Grex); the QEI-only results are kept in `~/qei_inputs/site_qeionly`.
+
+Open: the host community, its place names and spellings, the dictionary and its licence; the
+seven unlabelled libraries; the sample "CDIT4 / Itivia" (14 Sep 2025, no site in the sheet),
+where metabat_1213 shows a trace.
 
 Live site: <https://cryomics.org/naming/qei/>. `env_slug`: `qei`; the API key file
 `~/.qei.env` on the host is not set up yet.

@@ -167,6 +167,10 @@ mods = {}
 for lab, r in own_rows("%s/metabolism/modules/module_completeness.tsv" % M, "mag_id").items():
     mods[lab] = {k: float(v) for k, v in (r or {}).items() if k != "mag_id" and v and float(v) > 0}
 for lab, _ in specs:
+    if not mods[lab]:
+        # e.g. binette bins, which some runs leave out of module_completeness.tsv: run danaSeq's
+        # kegg_module_completeness.py --input <dir with <label>.tsv> on the bin's annotation instead
+        print("[WARN] %s: no row in module_completeness.tsv; modules.json is empty" % lab, file=sys.stderr)
     json.dump(sorted(mods[lab].items(), key=lambda x: -x[1]), open("%s/modules.json" % out[lab], "w"))
 
 # mobile elements: geNomad viruses (incl. proviruses, <contig>|provirus_...) and plasmids

@@ -363,62 +363,62 @@
   "lorbin_007": {
    "habitat": "marine",
    "dir": "~/qei_inputs/site/lorbin_007",
-   "tree": "~/qei_inputs/gtdbtk_r226/gtdbtk_trees/gtdbtk.bac120.classify.tree.1.tree",
-   "gtdbtk_summary": "~/qei_inputs/gtdbtk_r226/gtdbtk_taxonomy.tsv"
+   "tree": "~/qei_inputs/r232/gtdbtk.bac120.classify.tree.1.tree",
+   "gtdbtk_summary": "~/qei_inputs/r232/gtdbtk.bac120.summary.tsv"
   },
   "lorbin_115": {
    "habitat": "marine",
    "dir": "~/qei_inputs/site/lorbin_115",
    "tree": "~/qei_inputs/gtdbtk_r226/gtdbtk_trees/gtdbtk.bac120.classify.tree.2.tree",
-   "gtdbtk_summary": "~/qei_inputs/gtdbtk_r226/gtdbtk_taxonomy.tsv"
+   "gtdbtk_summary": "~/qei_inputs/r232/gtdbtk.bac120.summary.tsv"
   },
   "vamb_3151": {
    "habitat": "marine",
    "dir": "~/qei_inputs/site/vamb_3151",
-   "tree": "~/qei_inputs/gtdbtk_r226/gtdbtk_trees/gtdbtk.bac120.classify.tree.3.tree",
-   "gtdbtk_summary": "~/qei_inputs/gtdbtk_r226/gtdbtk_taxonomy.tsv"
+   "tree": "~/qei_inputs/r232/gtdbtk.bac120.classify.tree.3.tree",
+   "gtdbtk_summary": "~/qei_inputs/r232/gtdbtk.bac120.summary.tsv"
   },
   "metabat_1213": {
    "habitat": "marine",
    "dir": "~/qei_inputs/site/metabat_1213",
-   "tree": "~/qei_inputs/gtdbtk_r226/gtdbtk_trees/gtdbtk.bac120.classify.tree.3.tree",
-   "gtdbtk_summary": "~/qei_inputs/gtdbtk_r226/gtdbtk_taxonomy.tsv"
+   "tree": "~/qei_inputs/r232/gtdbtk.bac120.classify.tree.3.tree",
+   "gtdbtk_summary": "~/qei_inputs/r232/gtdbtk.bac120.summary.tsv"
   },
   "lorbin_003": {
    "habitat": "marine",
    "dir": "~/qei_inputs/site/lorbin_003",
-   "tree": "~/qei_inputs/gtdbtk_r226/gtdbtk_trees/gtdbtk.bac120.classify.tree.1.tree",
-   "gtdbtk_summary": "~/qei_inputs/gtdbtk_r226/gtdbtk_taxonomy.tsv"
+   "tree": "~/qei_inputs/r232/gtdbtk.bac120.classify.tree.1.tree",
+   "gtdbtk_summary": "~/qei_inputs/r232/gtdbtk.bac120.summary.tsv"
   },
   "lorbin_083": {
    "habitat": "marine",
    "dir": "~/qei_inputs/site/lorbin_083",
    "tree": "~/qei_inputs/gtdbtk_r226/gtdbtk_trees/gtdbtk.bac120.classify.tree.5.tree",
-   "gtdbtk_summary": "~/qei_inputs/gtdbtk_r226/gtdbtk_taxonomy.tsv"
+   "gtdbtk_summary": "~/qei_inputs/r232/gtdbtk.bac120.summary.tsv"
   },
   "metabat_1066": {
    "habitat": "marine",
    "dir": "~/qei_inputs/site/metabat_1066",
-   "tree": "~/qei_inputs/gtdbtk_r226/gtdbtk_trees/gtdbtk.bac120.classify.tree.1.tree",
-   "gtdbtk_summary": "~/qei_inputs/gtdbtk_r226/gtdbtk_taxonomy.tsv"
+   "tree": "~/qei_inputs/r232/gtdbtk.bac120.classify.tree.1.tree",
+   "gtdbtk_summary": "~/qei_inputs/r232/gtdbtk.bac120.summary.tsv"
   },
   "comebin_1303": {
    "habitat": "marine",
    "dir": "~/qei_inputs/site/comebin_1303",
-   "tree": "~/qei_inputs/gtdbtk_r226/gtdbtk_trees/gtdbtk.bac120.classify.tree.2.tree",
-   "gtdbtk_summary": "~/qei_inputs/gtdbtk_r226/gtdbtk_taxonomy.tsv"
+   "tree": "~/qei_inputs/r232/gtdbtk.bac120.classify.tree.2.tree",
+   "gtdbtk_summary": "~/qei_inputs/r232/gtdbtk.bac120.summary.tsv"
   },
   "lorbin_136": {
    "habitat": "marine",
    "dir": "~/qei_inputs/site/lorbin_136",
-   "tree": "~/qei_inputs/gtdbtk_r226/gtdbtk_trees/gtdbtk.bac120.classify.tree.1.tree",
-   "gtdbtk_summary": "~/qei_inputs/gtdbtk_r226/gtdbtk_taxonomy.tsv"
+   "tree": "~/qei_inputs/r232/gtdbtk.bac120.classify.tree.1.tree",
+   "gtdbtk_summary": "~/qei_inputs/r232/gtdbtk.bac120.summary.tsv"
   },
   "dastool-metabat_1141_sub": {
    "habitat": "marine",
    "dir": "~/qei_inputs/site/dastool-metabat_1141_sub",
-   "tree": "~/qei_inputs/gtdbtk_r226/gtdbtk_trees/gtdbtk.bac120.classify.tree.3.tree",
-   "gtdbtk_summary": "~/qei_inputs/gtdbtk_r226/gtdbtk_taxonomy.tsv"
+   "tree": "~/qei_inputs/r232/gtdbtk.bac120.classify.tree.3.tree",
+   "gtdbtk_summary": "~/qei_inputs/r232/gtdbtk.bac120.summary.tsv"
   }
  },
  "extract": {
@@ -428,5 +428,10 @@
   },
   "local_flowcells": [],
   "sketch_tables": {}
- }
+ },
+ "gtdbtk_runs": [
+  "~/qei_inputs/r232"
+ ],
+ "ani_table": "~/qei_inputs/r232/skani.tsv",
+ "gtdb_taxonomy": "~/qei_inputs/r232/gtdb_taxonomy.tsv"
 }
